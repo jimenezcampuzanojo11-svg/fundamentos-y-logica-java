@@ -47,5 +47,5 @@ El código está organizado en tres secciones cronológicas bien definidas para 
 ---
 
 ## 🔗 Proyectos Relacionados
-*   🗄️ Visita mi repositorio de [curso-mysql-practicas](https://github.com) para ver cómo gestiono bases de datos.
+*   🗄️ Visita mi repositorio de [Prácticas en MySQL](https://github.com/jimenezcampuzanojo11-svg/curso-mysql-practicas) para ver cómo gestiono bases de datos.
 
