@@ -48,4 +48,4 @@ El código está organizado en tres secciones cronológicas bien definidas para 
 
 ## 🔗 Proyectos Relacionados
 *   🗄️ Visita mi repositorio de [Prácticas en MySQL](https://github.com) para ver cómo gestiono bases de datos.
-*
+
