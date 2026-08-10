@@ -47,7 +47,7 @@ El código está organizado en tres secciones cronológicas bien definidas para 
 ---
 
 ## 🔗 Proyectos Relacionados
-*   🗄️ Visita mi repositorio de [Prácticas en MySQL](https://github.com/jimenezcampuzanojo11-svg/curso-mysql-practicas) para ver cómo gestiono bases de datos.
+*   🗄️ [Prácticas en MySQL](https://github.com/jimenezcampuzanojo11-svg/curso-mysql-practicas): Mi repositorio donde gestiono, diseño y estructuro bases de datos relacionales.
 *   ☕ [Java Swing Prácticas](https://github.com/jimenezcampuzanojo11-svg/java-swing-practicas):
     Colección de 17 ejercicios interactivos diseñados completamente mediante código puro.
 *   🏢 [Proyecto Final: Sistema Coca-Cola](https://github.com/jimenezcampuzanojo11-svg/sistema-coca-cola):                      Aplicación de escritorio completa para el control vacacional de empleados basada en el curso de Enertos.
