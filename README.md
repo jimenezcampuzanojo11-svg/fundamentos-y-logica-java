@@ -51,3 +51,4 @@ El código está organizado en tres secciones cronológicas bien definidas para 
 *   ☕ [Java Swing Prácticas](https://github.com/jimenezcampuzanojo11-svg/java-swing-practicas):
     Colección de 17 ejercicios interactivos diseñados completamente mediante código puro.
 *   🏢 [Proyecto Final: Sistema Coca-Cola](https://github.com/jimenezcampuzanojo11-svg/sistema-coca-cola):                      Aplicación de escritorio completa para el control vacacional de empleados basada en el curso de Ernesto.
+*   🌐 [Prácticas de HTML y CSS](https://github.com/jimenezcampuzanojo11-svg/html-css-practicas): Colección de 19 ejercicios de maquetación y diseño web en HTML5 y CSS3 desarrollados en IntelliJ IDEA.
